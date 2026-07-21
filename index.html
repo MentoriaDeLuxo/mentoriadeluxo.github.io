@@ -14,6 +14,7 @@
             --card-bg: #230829;
             --text-light: #ffffff;
             --text-muted: #f3c1f7;
+            --gold: #ffd700;
         }
 
         * {
@@ -40,7 +41,7 @@
             max-width: 480px;
             background: var(--card-bg);
             border-radius: 24px;
-            padding: 40px 30px;
+            padding: 40px 24px;
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
             border: 1px solid rgba(255, 0, 127, 0.2);
             text-align: center;
@@ -48,7 +49,7 @@
             overflow: hidden;
         }
 
-        /* Ícone de Sucesso Animado (Checkmark) */
+        /* Ícone de Sucesso Animado */
         .success-icon {
             width: 80px;
             height: 80px;
@@ -58,7 +59,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 30px;
+            margin: 0 auto 24px;
             color: var(--pink-strong);
             box-shadow: 0 0 20px rgba(255, 0, 127, 0.3);
             animation: popIn 0.5s ease-out;
@@ -71,7 +72,7 @@
         }
 
         h1 {
-            font-size: 28px;
+            font-size: 26px;
             font-weight: 800;
             margin-bottom: 10px;
             color: #ffffff;
@@ -82,53 +83,72 @@
         }
 
         .subtitle {
-            font-size: 16px;
+            font-size: 15px;
             color: var(--text-muted);
-            margin-bottom: 35px;
+            margin-bottom: 28px;
             line-height: 1.5;
         }
 
-        /* Seção da Recompensa (Onde você entrega o prêmio) */
+        /* Seção do Prêmio de R$ 50 */
         .reward-section {
-            background: rgba(107, 45, 117, 0.2);
-            border: 1px dashed rgba(255, 0, 127, 0.3);
-            border-radius: 16px;
-            padding: 20px;
-            margin-bottom: 35px;
+            background: rgba(107, 45, 117, 0.25);
+            border: 1px dashed rgba(255, 0, 127, 0.4);
+            border-radius: 20px;
+            padding: 24px 18px;
+            margin-bottom: 30px;
         }
 
-        .reward-title {
-            font-size: 14px;
+        .reward-badge {
+            font-size: 13px;
             text-transform: uppercase;
-            font-weight: bold;
-            color: var(--pink-strong);
-            margin-bottom: 10px;
-        }
-
-        .reward-code {
-            font-size: 24px;
             font-weight: 800;
+            color: var(--gold);
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .reward-value {
+            font-size: 36px;
+            font-weight: 900;
             color: #ffffff;
-            letter-spacing: 2px;
-            margin-bottom: 5px;
+            margin-bottom: 12px;
+            text-shadow: 0 0 15px rgba(255, 0, 127, 0.4);
         }
 
-        .reward-inst {
-            font-size: 12px;
-            color: var(--text-muted);
+        .reward-options {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.6;
+            text-align: left;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 16px;
+            border-radius: 12px;
+            margin-top: 10px;
         }
 
-        /* Botões de Ação Final (CTA) */
+        .reward-options ul {
+            list-style: none;
+            margin-top: 8px;
+        }
+
+        .reward-options li {
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Botão de Resgate */
         .cta-buttons {
             display: flex;
             flex-direction: column;
-            gap: 15px;
+            gap: 14px;
         }
 
         a.btn {
             display: block;
             width: 100%;
-            padding: 18px;
+            padding: 18px 12px;
             border-radius: 14px;
             text-decoration: none;
             font-size: 16px;
@@ -137,7 +157,6 @@
             text-align: center;
         }
 
-        /* Botão Principal (Ir para o Catálogo/Loja) */
         a.btn-primary {
             background: linear-gradient(135deg, var(--purple-light), var(--pink-strong));
             color: white;
@@ -149,20 +168,10 @@
             box-shadow: 0 8px 20px rgba(255, 0, 127, 0.5);
         }
 
-        /* Botão Secundário (Enviar Conto Erótico) */
-        a.btn-secondary {
-            background: rgba(255, 255, 255, 0.05);
-            color: white;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        a.btn-secondary:hover {
-            background: rgba(255, 255, 255, 0.1);
-        }
-
         @media (max-width: 400px) {
-            .container { padding: 30px 20px; }
-            h1 { font-size: 24px; }
+            .container { padding: 30px 18px; }
+            h1 { font-size: 22px; }
+            .reward-value { font-size: 30px; }
         }
     </style>
 </head>
@@ -176,23 +185,28 @@
             </svg>
         </div>
 
-        <h1>Respostas Recebidas!</h1>
-        <p class="subtitle">Parabéns! Suas respostas foram enviadas com sucesso para a Mentoria de Luxo. Conforme prometido, aqui está sua recompensa instantânea:</p>
+        <h1>Respostas Confirmadas!</h1>
+        <p class="subtitle">Obrigada por responder nosso questionário! Você garantiu o seu prêmio de recompensa:</p>
 
-        <!-- SEÇÃO DE RECOMPENSA (Personalize aqui!) -->
+        <!-- SEÇÃO DO PRÊMIO DE R$ 50 -->
         <div class="reward-section">
-            <div class="reward-title">Seu Voucher de Desconto</div>
-            <div class="reward-code">LUXO25</div>
-            <div class="reward-inst">Copie este código e use no fechamento do seu pedido para ganhar 25% OFF + Frete Grátis em qualquer vibrador do catálogo!</div>
+            <div class="reward-badge">Seu Prêmio Garantido</div>
+            <div class="reward-value">R$ 50,00</div>
+            
+            <div class="reward-options">
+                <strong>Escolha como deseja receber:</strong>
+                <ul>
+                    <li>💸 <strong>Opção 1:</strong> R$ 50,00 em dinheiro (via PIX).</li>
+                    <li>🎁 <strong>Opção 2:</strong> Um Vibrador Novo enviado para sua casa.</li>
+                </ul>
+            </div>
         </div>
 
-        <!-- BOTÕES DE AÇÃO FINAL (Personalize os links!) -->
+        <!-- BOTÃO PARA RESPONDER POR E-MAIL -->
         <div class="cta-buttons">
-            <!-- LINK 1: Mudar '#' para o link do seu catálogo/loja -->
-            <a href="#" class="btn btn-primary">👉 Acessar Catálogo & Resgatar Voucher</a>
-            
-            <!-- LINK 2: Mudar '#' para o link onde ela envia o conto (pode ser o seu WhatsApp) -->
-            <a href="#" class="btn btn-secondary">Quero escrever contos e ser paga!</a>
+            <a href="mailto:promocoesebrindes2026@gmail.com?subject=Escolha%20do%20Meu%20Prêmio%20-%20Mentoria%20de%20Luxo&body=Olá!%20Acabei%20de%20responder%20o%20questionário.%0A%0AMeu%20Nome/Apelido:%20%0A%0AQuero%20receber%20meu%20prêmio%20como:%0A(%20)%20R$%2050,00%20via%20PIX%20(Minha%20chave%20PIX%20é:%20____)%0A(%20)%20Um%20Vibrador%20Novo" class="btn btn-primary">
+                ✉️ Clique Aqui para Escolher seu Prêmio por E-mail
+            </a>
         </div>
     </div>
 
