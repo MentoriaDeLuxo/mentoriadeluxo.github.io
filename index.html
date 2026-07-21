@@ -132,13 +132,13 @@
         }
 
         .reward-options li {
-            margin-bottom: 6px;
+            margin-bottom: 8px;
             display: flex;
             align-items: center;
             gap: 8px;
         }
 
-        /* Botão de Resgate */
+        /* Botões de Ação */
         .cta-buttons {
             display: flex;
             flex-direction: column;
@@ -148,13 +148,14 @@
         a.btn {
             display: block;
             width: 100%;
-            padding: 18px 12px;
+            padding: 18px 14px;
             border-radius: 14px;
             text-decoration: none;
-            font-size: 16px;
+            font-size: 15px;
             font-weight: 700;
             transition: all 0.2s ease;
             text-align: center;
+            line-height: 1.4;
         }
 
         a.btn-primary {
@@ -166,6 +167,18 @@
         a.btn-primary:hover {
             transform: translateY(-2px);
             box-shadow: 0 8px 20px rgba(255, 0, 127, 0.5);
+        }
+
+        a.btn-secondary {
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            border: 1px solid rgba(255, 0, 127, 0.3);
+            font-size: 14px;
+        }
+
+        a.btn-secondary:hover {
+            background: rgba(255, 0, 127, 0.15);
+            color: #ffffff;
         }
 
         @media (max-width: 400px) {
@@ -196,16 +209,22 @@
             <div class="reward-options">
                 <strong>Escolha como deseja receber:</strong>
                 <ul>
-                    <li>💸 <strong>Opção 1:</strong> R$ 50,00 em dinheiro (via PIX).</li>
-                    <li>🎁 <strong>Opção 2:</strong> Um Vibrador Novo enviado para sua casa.</li>
+                    <li>💵 <strong>Opção 1:</strong> R$ 50,00 em prêmio direto.</li>
+                    <li>🎁 <strong>Opção 2:</strong> Um Vibrador Novo entregue na sua casa.</li>
                 </ul>
             </div>
         </div>
 
-        <!-- BOTÃO PARA RESPONDER POR E-MAIL -->
+        <!-- BOTÕES DE AÇÃO -->
         <div class="cta-buttons">
-            <a href="mailto:promocoesebrindes2026@gmail.com?subject=Escolha%20do%20Meu%20Prêmio%20-%20Mentoria%20de%20Luxo&body=Olá!%20Acabei%20de%20responder%20o%20questionário.%0A%0AMeu%20Nome/Apelido:%20%0A%0AQuero%20receber%20meu%20prêmio%20como:%0A(%20)%20R$%2050,00%20via%20PIX%20(Minha%20chave%20PIX%20é:%20____)%0A(%20)%20Um%20Vibrador%20Novo" class="btn btn-primary">
+            <!-- BOTÃO 1: RESGATE DO PRÊMIO -->
+            <a href="mailto:promocoesebrindes2026@gmail.com?subject=Escolha%20do%20Meu%20Prêmio%20-%20Mentoria%20de%20Luxo&body=Olá!%20Acabei%20de%20responder%20o%20questionário.%0A%0AMeu%20Nome/Apelido:%20%0A%0AQuero%20receber%20meu%20prêmio%20como:%0A(%20)%20R$%2050,00%0A(%20)%20Um%20Vibrador%20Novo" class="btn btn-primary">
                 ✉️ Clique Aqui para Escolher seu Prêmio por E-mail
+            </a>
+
+            <!-- BOTÃO 2: OPORTUNIDADE V VENDA DE CONTEÚDO ANÔNIMO -->
+            <a href="mailto:promocoesebrindes2026@gmail.com?subject=Interesse%20em%20Venda%20de%20Fotos/Vídeos%20Anônimos&body=Olá!%20Tenho%20interesse%20em%20vender%20fotos%20e%20vídeos%20usando%20brinquedos%20de%20forma%20100%25%20anônima.%20Como%20funciona?" class="btn btn-secondary">
+                🔥 Tenho desejo de vender fotos e vídeos usando brinquedos e ser recompensada, de forma anônima sem mostrar rosto (ganhos de até R$ 200)
             </a>
         </div>
     </div>
